@@ -1,0 +1,58 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main container */
+#About {
+  padding: 60px 120px;
+  background-color: #f4f6f9;
+  color: #222;
+}
+
+/* Page heading */
+#About h1 {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 40px;
+  color: #0d1b2a;
+}
+
+/* Each section card */
+#About section {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Section headings */
+#About h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #1a237e;
+}
+
+/* Paragraphs */
+#About p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #333;
+  max-width: 900px;
+}
+
+/* Lists */
+#About ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+#About ul li {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #444;
+}

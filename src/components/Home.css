@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+}
+#home{
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url("../images/college1.jpg");
+    margin-top: 10px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+}
+#home section {
+min-height: auto;
+  padding: 40px 60px;
+  justify-content: center;
+}
+#heading {
+  color: rgb(3, 210, 247);
+  font-weight: bold;
+  font-size: 42px;
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 100px;
+}
+#home h2 {
+  color: #ffd54f;
+  margin-bottom: 15px;
+  font-size: 30px;
+}
+#home p {
+  font-size: 17px;
+  line-height: 1.7;
+   color: white; 
+}
+#home #para {
+  font-size: 17px;
+  line-height: 1.7;
+  text-align: center;
+  color: white;  
+}
+#home ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+#home ul li {
+  font-size: 17px;
+  margin-bottom: 10px;
+   color: white;  
+}
+#updates {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 30px;
+  border-radius: 10px;
+}
+#updates ul li{
+    color: white;
+}
+#academic{
+    margin-bottom: 10px;
+}
+#campus{
+    margin-top: 10px;
+    margin-bottom: -50px;
+}
+#why{
+    margin-bottom: -50px;
+}
